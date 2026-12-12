@@ -1,5 +1,5 @@
 ---
-title: 'Panduan Membedakan Madu Murni Asli & Suplemen Herbal Sehat di Bawah 99 Ribu di Jakarta Barat'
+title: 'Jual & Promo Hemat: Membedakan Madu Murni Asli & Suplemen Herbal Sehat di Bawah 99 Ribu di Jakarta Barat'
 seoTitle: 'Panduan Membedakan Madu Murni Asli & Suplemen Herbal Sehat di Bawah 99 Ribu di Jakarta Barat'
 description: 'Panduan kurasi madu murni asli herbal murah untuk warga Jakarta Barat, DKI Jakarta (Grogol, Puri Indah, Kebon Jeruk & Palmerah). Pilihan produk berkualitas teruji dengan harga maksimal Rp 99.000.'
 publishDate: '27 November 2026'

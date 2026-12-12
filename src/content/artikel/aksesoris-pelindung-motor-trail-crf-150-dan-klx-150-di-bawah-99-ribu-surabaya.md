@@ -1,5 +1,5 @@
 ---
-title: 'Pilihan Aksesoris Modifikasi & Pelindung Mesin CRF / KLX 150 di Bawah 99 Ribu di Surabaya'
+title: 'Jual & Promo Hemat: Pilihan Aksesoris Modifikasi & Pelindung Mesin CRF / KLX 150 di Bawah 99 Ribu di Surabaya'
 seoTitle: 'Pilihan Aksesoris Modifikasi & Pelindung Mesin CRF / KLX 150 di Bawah 99 Ribu di Surabaya'
 description: 'Panduan kurasi aksesoris motor crf klx 150 murah untuk warga Surabaya, Jawa Timur (Gubeng, Wonokromo, Rungkut & Tandes). Pilihan produk berkualitas teruji dengan harga maksimal Rp 99.000.'
 publishDate: '10 Desember 2026'

@@ -1,5 +1,5 @@
 ---
-title: 'Panduan Memilih Rompi Shalat & Kurta Pria Bahan Adem Elegan di Bawah 99 Ribu di Surabaya'
+title: 'Jual & Promo Hemat: Memilih Rompi Shalat & Kurta Pria Bahan Adem Elegan di Bawah 99 Ribu di Surabaya'
 seoTitle: 'Panduan Memilih Rompi Shalat & Kurta Pria Bahan Adem Elegan di Bawah 99 Ribu di Surabaya'
 description: 'Panduan kurasi rompi shalat kurta pria murah untuk warga Surabaya, Jawa Timur (Gubeng, Wonokromo, Rungkut & Tandes). Pilihan produk berkualitas teruji dengan harga maksimal Rp 99.000.'
 publishDate: '6 Desember 2026'

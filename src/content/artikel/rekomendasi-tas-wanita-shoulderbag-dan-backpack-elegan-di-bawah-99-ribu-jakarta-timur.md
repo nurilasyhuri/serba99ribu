@@ -1,5 +1,5 @@
 ---
-title: 'Rekomendasi Tas Wanita Shoulderbag & Backpack Kulit Sintetis di Bawah 99 Ribu di Jakarta Timur'
+title: 'Jual & Promo Hemat: Tas Wanita Shoulderbag & Backpack Kulit Sintetis di Bawah 99 Ribu di Jakarta Timur'
 seoTitle: 'Rekomendasi Tas Wanita Shoulderbag & Backpack Kulit Sintetis di Bawah 99 Ribu di Jakarta Timur'
 description: 'Panduan kurasi tas wanita shoulderbag murah elegan untuk warga Jakarta Timur, DKI Jakarta (Rawamangun, Duren Sawit, Cakung & Ciracas). Pilihan produk berkualitas teruji dengan harga maksimal Rp 99.000.'
 publishDate: '30 November 2026'

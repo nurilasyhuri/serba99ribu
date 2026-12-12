@@ -1,5 +1,5 @@
 ---
-title: 'Rekomendasi Extrait de Parfum 30ml Aroma Mewah Tahan 8 Jam di Bawah 99 Ribu di Jakarta Selatan'
+title: 'Jual & Promo Hemat: Extrait de Parfum 30ml Aroma Mewah Tahan 8 Jam di Bawah 99 Ribu di Jakarta Selatan'
 seoTitle: 'Rekomendasi Extrait de Parfum 30ml Aroma Mewah Tahan 8 Jam di Bawah 99 Ribu di Jakarta Selatan'
 description: 'Panduan kurasi extrait de parfum murah tahan lama untuk warga Jakarta Selatan, DKI Jakarta (Kebayoran Baru, Tebet, Cilandak & Setiabudi). Pilihan produk berkualitas teruji dengan harga maksimal Rp 99.000.'
 publishDate: '18 November 2026'

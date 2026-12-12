@@ -1,5 +1,5 @@
 ---
-title: 'Rekomendasi Tas Wanita Shoulderbag & Backpack Kulit Sintetis di Bawah 99 Ribu di Jakarta Barat'
+title: 'Jual & Promo Hemat: Tas Wanita Shoulderbag & Backpack Kulit Sintetis di Bawah 99 Ribu di Jakarta Barat'
 seoTitle: 'Rekomendasi Tas Wanita Shoulderbag & Backpack Kulit Sintetis di Bawah 99 Ribu di Jakarta Barat'
 description: 'Panduan kurasi tas wanita shoulderbag murah elegan untuk warga Jakarta Barat, DKI Jakarta (Grogol, Puri Indah, Kebon Jeruk & Palmerah). Pilihan produk berkualitas teruji dengan harga maksimal Rp 99.000.'
 publishDate: '23 November 2026'

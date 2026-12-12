@@ -1,5 +1,5 @@
 ---
-title: 'Panduan Membedakan Madu Murni Asli & Suplemen Herbal Sehat di Bawah 99 Ribu di Jakarta Selatan'
+title: 'Jual & Promo Hemat: Membedakan Madu Murni Asli & Suplemen Herbal Sehat di Bawah 99 Ribu di Jakarta Selatan'
 seoTitle: 'Panduan Membedakan Madu Murni Asli & Suplemen Herbal Sehat di Bawah 99 Ribu di Jakarta Selatan'
 description: 'Panduan kurasi madu murni asli herbal murah untuk warga Jakarta Selatan, DKI Jakarta (Kebayoran Baru, Tebet, Cilandak & Setiabudi). Pilihan produk berkualitas teruji dengan harga maksimal Rp 99.000.'
 publishDate: '20 November 2026'

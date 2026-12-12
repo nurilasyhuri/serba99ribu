@@ -1,5 +1,5 @@
 ---
-title: 'Rekomendasi Extrait de Parfum 30ml Aroma Mewah Tahan 8 Jam di Bawah 99 Ribu di Jakarta Barat'
+title: 'Jual & Promo Hemat: Extrait de Parfum 30ml Aroma Mewah Tahan 8 Jam di Bawah 99 Ribu di Jakarta Barat'
 seoTitle: 'Rekomendasi Extrait de Parfum 30ml Aroma Mewah Tahan 8 Jam di Bawah 99 Ribu di Jakarta Barat'
 description: 'Panduan kurasi extrait de parfum murah tahan lama untuk warga Jakarta Barat, DKI Jakarta (Grogol, Puri Indah, Kebon Jeruk & Palmerah). Pilihan produk berkualitas teruji dengan harga maksimal Rp 99.000.'
 publishDate: '25 November 2026'

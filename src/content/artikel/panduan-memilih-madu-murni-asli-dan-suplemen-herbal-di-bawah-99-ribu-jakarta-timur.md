@@ -1,5 +1,5 @@
 ---
-title: 'Panduan Membedakan Madu Murni Asli & Suplemen Herbal Sehat di Bawah 99 Ribu di Jakarta Timur'
+title: 'Jual & Promo Hemat: Membedakan Madu Murni Asli & Suplemen Herbal Sehat di Bawah 99 Ribu di Jakarta Timur'
 seoTitle: 'Panduan Membedakan Madu Murni Asli & Suplemen Herbal Sehat di Bawah 99 Ribu di Jakarta Timur'
 description: 'Panduan kurasi madu murni asli herbal murah untuk warga Jakarta Timur, DKI Jakarta (Rawamangun, Duren Sawit, Cakung & Ciracas). Pilihan produk berkualitas teruji dengan harga maksimal Rp 99.000.'
 publishDate: '5 Desember 2026'

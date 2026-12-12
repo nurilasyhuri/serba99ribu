@@ -1,5 +1,5 @@
 ---
-title: 'Rekomendasi Tas Wanita Shoulderbag & Backpack Kulit Sintetis di Bawah 99 Ribu di Jakarta Selatan'
+title: 'Jual & Promo Hemat: Tas Wanita Shoulderbag & Backpack Kulit Sintetis di Bawah 99 Ribu di Jakarta Selatan'
 seoTitle: 'Rekomendasi Tas Wanita Shoulderbag & Backpack Kulit Sintetis di Bawah 99 Ribu di Jakarta Selatan'
 description: 'Panduan kurasi tas wanita shoulderbag murah elegan untuk warga Jakarta Selatan, DKI Jakarta (Kebayoran Baru, Tebet, Cilandak & Setiabudi). Pilihan produk berkualitas teruji dengan harga maksimal Rp 99.000.'
 publishDate: '16 November 2026'

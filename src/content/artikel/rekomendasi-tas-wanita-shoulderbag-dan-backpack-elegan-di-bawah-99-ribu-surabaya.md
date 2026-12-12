@@ -1,5 +1,5 @@
 ---
-title: 'Rekomendasi Tas Wanita Shoulderbag & Backpack Kulit Sintetis di Bawah 99 Ribu di Surabaya'
+title: 'Jual & Promo Hemat: Tas Wanita Shoulderbag & Backpack Kulit Sintetis di Bawah 99 Ribu di Surabaya'
 seoTitle: 'Rekomendasi Tas Wanita Shoulderbag & Backpack Kulit Sintetis di Bawah 99 Ribu di Surabaya'
 description: 'Panduan kurasi tas wanita shoulderbag murah elegan untuk warga Surabaya, Jawa Timur (Gubeng, Wonokromo, Rungkut & Tandes). Pilihan produk berkualitas teruji dengan harga maksimal Rp 99.000.'
 publishDate: '7 Desember 2026'

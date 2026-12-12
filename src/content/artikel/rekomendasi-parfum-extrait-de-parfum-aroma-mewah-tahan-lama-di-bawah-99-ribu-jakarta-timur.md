@@ -1,5 +1,5 @@
 ---
-title: 'Rekomendasi Extrait de Parfum 30ml Aroma Mewah Tahan 8 Jam di Bawah 99 Ribu di Jakarta Timur'
+title: 'Jual & Promo Hemat: Extrait de Parfum 30ml Aroma Mewah Tahan 8 Jam di Bawah 99 Ribu di Jakarta Timur'
 seoTitle: 'Rekomendasi Extrait de Parfum 30ml Aroma Mewah Tahan 8 Jam di Bawah 99 Ribu di Jakarta Timur'
 description: 'Panduan kurasi extrait de parfum murah tahan lama untuk warga Jakarta Timur, DKI Jakarta (Rawamangun, Duren Sawit, Cakung & Ciracas). Pilihan produk berkualitas teruji dengan harga maksimal Rp 99.000.'
 publishDate: '3 Desember 2026'

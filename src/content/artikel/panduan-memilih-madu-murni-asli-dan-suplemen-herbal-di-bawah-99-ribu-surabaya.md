@@ -1,5 +1,5 @@
 ---
-title: 'Panduan Membedakan Madu Murni Asli & Suplemen Herbal Sehat di Bawah 99 Ribu di Surabaya'
+title: 'Jual & Promo Hemat: Membedakan Madu Murni Asli & Suplemen Herbal Sehat di Bawah 99 Ribu di Surabaya'
 seoTitle: 'Panduan Membedakan Madu Murni Asli & Suplemen Herbal Sehat di Bawah 99 Ribu di Surabaya'
 description: 'Panduan kurasi madu murni asli herbal murah untuk warga Surabaya, Jawa Timur (Gubeng, Wonokromo, Rungkut & Tandes). Pilihan produk berkualitas teruji dengan harga maksimal Rp 99.000.'
 publishDate: '11 Desember 2026'
