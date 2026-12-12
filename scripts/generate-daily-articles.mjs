@@ -2,6 +2,124 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+// --- Buying Keyword Enrichment (auto-injected) ---
+const __BUYING_KW_MARKER = '<!-- buying-kw-v1 -->';
+const __BUYING_KW_RULES = [
+  {
+    "pattern": "fashion|baju|kaos|kemeja|gamis|hijab|tas|sepatu|sandal|dompet|parfum|kecantikan|skincare",
+    "tags": [
+      "beli fashion murah di bawah 99 ribu",
+      "jual parfum & aksesoris hemat",
+      "promo belanja online 99rb",
+      "toko online murah berkualitas"
+    ],
+    "h2": "Beli Produk Fashion & Gaya Hidup Hemat di Bawah Rp 99.000",
+    "intro": "Ingin **beli fashion, tas, parfum, atau produk kecantikan murah berkualitas** tanpa menguras kantong? Di **Serba 99ribu**, seluruh produk pilihan dikurasi ketat dengan **harga promo maksimal Rp 99.000** — praktis, hemat, dan siap kirim ke seluruh Indonesia.",
+    "bullets": [
+      "**Harga Jelas Maksimal Rp 99.000**: Tidak perlu takut harga mahal untuk tampil rapi dan percaya diri setiap hari.",
+      "**Kurasi Kualitas Teruji**: Fokus pada bahan nyaman, jahitan rapi, dan fungsi optimal (*value for money*).",
+      "**Cocok untuk Belanja Pribadi maupun Reseller**: Pilihan tepat untuk kebutuhan harian, kado hemat, hingga stok jualan."
+    ],
+    "faqQ1": "Bagaimana cara beli produk fashion dan aksesoris di Serba 99ribu?",
+    "faqA1": "Anda bisa langsung memilih produk dari katalog Serba 99ribu dan melakukan pemesanan online dengan proses cepat serta pengiriman ke seluruh kota di Indonesia.",
+    "faqQ2": "Apakah semua produk benar-benar dibanderol di bawah Rp 99.000?",
+    "faqA2": "Ya, komitmen utama Serba 99ribu adalah menghadirkan kurasi produk esensial berkualitas dengan batas harga maksimal Rp 99.000."
+  },
+  {
+    "pattern": "peluang|usaha|reseller|grosir|bisnis|umkm",
+    "tags": [
+      "peluang usaha reseller modal kecil",
+      "supplier barang grosir di bawah 99rb",
+      "jual produk laris harian",
+      "beli paket usaha hemat"
+    ],
+    "h2": "Peluang Usaha Reseller, Grosir & Belanja Hemat di Serba 99ribu",
+    "intro": "Mencari **supplier barang murah untuk dijual lagi** atau **peluang usaha modal kecil** dengan produk cepat laku? **Serba 99ribu** membantu Anda menemukan kurasi produk harian paling dicari dengan **harga terjangkau di bawah Rp 99.000**.",
+    "bullets": [
+      "**Produk Fast-Moving & Dibutuhkan Harian**: Mudah dipasarkan di media sosial, marketplace, maupun toko sekitar.",
+      "**Modal Ringan & Harga Transparan**: Memudahkan pemula menghitung margin keuntungan dengan aman.",
+      "**Pengiriman Nasional Cepat**: Mendukung suplai kebutuhan pribadi maupun rintisan bisnis online Anda."
+    ],
+    "faqQ1": "Produk apa yang paling laris untuk memulai jualan dengan modal kecil?",
+    "faqA1": "Kategori perlengkapan rumah tangga, pembersih praktis, aksesoris otomotif, dan fashion harian di bawah 99 ribu memiliki perputaran paling cepat karena dibutuhkan terus-menerus.",
+    "faqQ2": "Apakah bisa beli satuan dulu untuk cek kualitas sebelum ambil banyak?",
+    "faqA2": "Tentu bisa. Anda dapat membeli satuan terlebih dahulu untuk membuktikan kualitas produk sebelum memesan lebih banyak."
+  },
+  {
+    "pattern": ".*",
+    "tags": [
+      "jual alat rumah tangga murah 99rb",
+      "beli kebutuhan harian hemat",
+      "promo produk praktis di bawah 99 ribu",
+      "toko online serba 99ribu"
+    ],
+    "h2": "Beli Produk Praktis & Kebutuhan Harian Harga di Bawah Rp 99.000",
+    "intro": "Sedang mencari **tempat beli perlengkapan rumah tangga, otomotif, dan kebutuhan harian murah berkualitas**? **Serba 99ribu** menghadirkan produk fungsional pilihan yang teruji manfaatnya dengan **harga hemat maksimal Rp 99.000**.",
+    "bullets": [
+      "**Pilihan Produk Solutif Sehari-hari**: Membantu pekerjaan rumah, perawatan kendaraan, dan aktivitas harian jadi lebih cepat.",
+      "**Harga Hemat Maksimal Rp 99.000**: Transparan, ramah di kantong, dan sebanding dengan kualitasnya.",
+      "**Belanja Praktis & Pengiriman Luas**: Siap dikirim ke Jabodetabek, seluruh Jawa, Sumatera, Kalimantan, Sulawesi, hingga Indonesia Timur."
+    ],
+    "faqQ1": "Apakah produk kebutuhan rumah tangga di Serba 99ribu tersedia ready stock?",
+    "faqA1": "Produk pilihan di katalog kami selalu diperbarui ketersediaannya agar proses pemesanan dan pengiriman berjalan cepat.",
+    "faqQ2": "Apakah bisa memesan beberapa kategori produk sekaligus dalam satu pengiriman?",
+    "faqA2": "Bisa. Anda dapat menggabungkan berbagai kebutuhan rumah tangga, otomotif, maupun gaya hidup dalam satu pesanan hemat."
+  }
+];
+
+function __enrichBuyingKeywordsMd(raw, slug) {
+  if (!raw || raw.includes(__BUYING_KW_MARKER)) return raw;
+  const fmMatch = raw.match(/^---\r?\n([\s\S]*?)\r?\n---/);
+  if (!fmMatch) return raw;
+  let fm = fmMatch[1];
+  const body = raw.slice(fmMatch[0].length);
+  const combined = `${slug} ${fm}`;
+  const rule = __BUYING_KW_RULES.find((r) => new RegExp(r.pattern, 'i').test(combined)) || __BUYING_KW_RULES[__BUYING_KW_RULES.length - 1];
+
+  const inlineMatch = fm.match(/^(tags:\s*)\[(.*?)\](\s*)$/m);
+  if (inlineMatch) {
+    const prefix = inlineMatch[1];
+    const inner = inlineMatch[2];
+    const quoteChar = inner.includes('"') ? '"' : "'";
+    const existing = [];
+    const itemRegex = /["']([^"']+)["']|([^,\s][^,]*)/g;
+    let m;
+    while ((m = itemRegex.exec(inner)) !== null) {
+      const val = (m[1] || m[2] || '').trim();
+      if (val) existing.push(val);
+    }
+    const lowerSet = new Set(existing.map((t) => t.toLowerCase()));
+    const toAdd = rule.tags.filter((t) => !lowerSet.has(t.toLowerCase()));
+    if (toAdd.length > 0) {
+      const merged = [...existing, ...toAdd].map((t) => `${quoteChar}${t.replace(new RegExp(quoteChar, 'g'), '')}${quoteChar}`);
+      fm = fm.replace(inlineMatch[0], `${prefix}[${merged.join(', ')}]${inlineMatch[3]}`);
+    }
+  } else {
+    const blockMatch = fm.match(/^tags:\s*\n((?:[ \t]*-[ \t]+.+\n?)+)/m);
+    if (blockMatch) {
+      const blockLines = blockMatch[1].split('\n').filter((l) => l.trim().startsWith('-'));
+      const existing = blockLines.map((l) => l.replace(/^[ \t]*-[ \t]+/, '').replace(/^["']|["']$/g, '').trim());
+      const lowerSet = new Set(existing.map((t) => t.toLowerCase()));
+      const toAdd = rule.tags.filter((t) => !lowerSet.has(t.toLowerCase()));
+      if (toAdd.length > 0) {
+        const firstLine = blockLines[0] || "  - 'x'";
+        const indentMatch = firstLine.match(/^([ \t]*-[ \t]+)/);
+        const indent = indentMatch ? indentMatch[1] : '  - ';
+        const trimmedVal = firstLine.replace(/^[ \t]*-[ \t]+/, '').trim();
+        const quote = trimmedVal.startsWith("'") ? "'" : trimmedVal.startsWith('"') ? '"' : '';
+        const extraLines = toAdd.map((t) => `${indent}${quote}${t}${quote}`).join('\n');
+        const originalBlock = blockMatch[0].replace(/\n$/, '');
+        const trailingNl = blockMatch[0].endsWith('\n') ? '\n' : '';
+        fm = fm.replace(blockMatch[0], `${originalBlock}\n${extraLines}${trailingNl}`);
+      }
+    }
+  }
+
+  const section = `\n\n${__BUYING_KW_MARKER}\n---\n\n## ${rule.h2}\n\n${rule.intro}\n\n${rule.bullets.map((b) => `- ${b}`).join('\n')}\n\n### Pertanyaan Umum Seputar Layanan & Harga\n\n**${rule.faqQ1}**\n${rule.faqA1}\n\n**${rule.faqQ2}**\n${rule.faqA2}\n`;
+  return `---\n${fm}\n---${body.trimEnd()}${section}`;
+}
+
+
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const projectRoot = path.resolve(__dirname, '..');
@@ -403,7 +521,7 @@ export function generateDailyArticles(count = 1) {
 
   for (const item of toPublish) {
     const filePath = path.join(artikelDir, `${item.slug}.md`);
-    fs.writeFileSync(filePath, item.content, 'utf8');
+    fs.writeFileSync(filePath, __enrichBuyingKeywordsMd(item.content, item.slug), 'utf8');
     console.log(`[ARTICLE-GENERATOR] Published new article: ${filePath}`);
     generatedFiles.push(filePath);
   }
